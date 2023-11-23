@@ -13,6 +13,18 @@ Download the BetterRanks plugin .jar file.
 Place it into your Minecraft server's plugins directory.
 Restart the server, or load the plugin dynamically if your server supports it.
 Configuration
+
+Permissions
+BetterRanks plugin uses a set of permissions to control access to various commands and functionalities. Here is the list of permissions along with their descriptions:
+
+betterranks.info: Allows access to the /br info command. Provides general information about the plugin.
+betterranks.add: Grants permission to use the /br add command. This command is used to assign or update a player's rank.
+betterranks.delete: Grants permission to use the /br delete command. This command is used to remove a rank from a player.
+betterranks.reload: Allows the use of /br reload to reload the plugin's configuration.
+betterranks.code: Grants access to use promo codes via the /br code command.
+betterranks.createcode: Allows the creation of promo codes through the /br createcode command.
+
+
 The plugin is highly configurable through the config.yml file. You can set logging levels, default ranks, and other important settings.
 
 Sample Configuration:
