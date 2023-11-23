@@ -38,10 +38,12 @@ log_level:
 # Additional configurations
 Usage
 Commands
-/br info: Displays plugin information.
-/br add [player] [rank] [time] [unit]: Adds or updates a rank for a player.
-/br delete [player]: Removes a rank from a player.
-More commands...
+- /br info: Displays plugin information.
+- /br add [player] [rank] [time] [unit]: Adds or updates a rank for a player.
+- /br delete [player]: Removes a rank from a player.
+- /br code [code]: Redeem your code, each user can redeem code from given pool only once!
+- /br createcode [maxUsers] [rank] [time] [unit] [poolName]: creates a random code under custom pool name. 
+- /br reload: Reloads config
 Rank Expiry Check
 The plugin automatically checks for rank expiries at configurable intervals and updates accordingly.
 
